@@ -1,0 +1,4 @@
+- insert:
+    - id: schedule-models
+      name: '@local/dsh-schedule-models'
+      config: {}

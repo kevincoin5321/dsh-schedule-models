@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Model hours",
+    "description": "Automatically pick session models for Beijing high-peak and idle hours. Set the two models independently, switch the rule on or off, and keep preferences locally.",
+    "detail": "docs/DETAIL.md"
+  }
+}
